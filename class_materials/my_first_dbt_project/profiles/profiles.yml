@@ -1,0 +1,11 @@
+my_first_dbt_project:
+  outputs:
+    dev:
+      path: /usr/local/dbt_repo/dev.duckdb
+      threads: 1
+      type: duckdb
+    prod:
+      path: /usr/local/dbt_repo/prod.duckdb
+      threads: 4
+      type: duckdb
+  target: dev

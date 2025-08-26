@@ -1,0 +1,23 @@
+models:
+  - name: price_daily_merged_inc3
+    description: price merged data
+    columns:
+      - name: ticker
+        tests:
+          - not_null:
+              name: my_not_null
+    config:
+      materialized: view
+      tags:
+        - daily
+        - price
+
+  - name: kospi200_constituents_daily_inc3
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - target_index_name
+            - ticker
+            - date_kst
+
+  - name: price_of_kospi200_daily_inc3

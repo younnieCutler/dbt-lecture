@@ -1,0 +1,5 @@
+version: "3.1"
+services:
+  scheduler:
+    volumes:
+      - /Users/chois/inflearn_class/my_first_dbt_project:/usr/local/dbt_repo:rw

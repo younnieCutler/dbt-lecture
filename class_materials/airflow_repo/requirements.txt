@@ -1,0 +1,6 @@
+# Astro Runtime includes the following pre-installed providers packages: https://www.astronomer.io/docs/astro/runtime-image-architecture#provider-packages
+astronomer-cosmos==1.9.2
+dbt-duckdb==1.9.2
+dbt-core==1.9.4
+protobuf==5.29.4
+opentelemetry-proto==1.33.0

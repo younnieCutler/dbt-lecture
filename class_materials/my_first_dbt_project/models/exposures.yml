@@ -1,0 +1,16 @@
+version: 2
+
+exposures:
+  - name: my_quant_app
+    label: 수익률이 높은 퀀트앱
+    type: application
+    maturity: high
+    url: https://youtube.com
+    description: >
+      앱입니다.
+
+    depends_on:
+      - ref('price_daily_merged')
+    owner:
+      name: Callum McData
+      email: data@jaffleshop.com

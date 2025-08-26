@@ -1,0 +1,19 @@
+sources:
+  - name: main
+    tables:
+      - name: index_constituents
+        freshness:
+          error_after:
+            count: 1
+            period: day
+        loaded_at_field: CAST(loaded_date_kst as timestamp)
+        tests:
+          - dbt_utils.recency:
+              datepart: day
+              interval: 30
+              field: CAST(loaded_date_kst as timestamp)
+
+
+      - name: price_daily1
+
+      - name: price_daily2
